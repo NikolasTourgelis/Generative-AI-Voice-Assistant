@@ -1,0 +1,8 @@
+openai
+SpeechRecognition
+gTTS
+ipython
+ipywidgets
+sounddevice
+scipy
+notebook
